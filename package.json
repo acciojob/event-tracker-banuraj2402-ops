@@ -1,14 +1,15 @@
 {
   "name": "react-boilerplate",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
     "test": "jest --no-color 2>output.txt",
     "start": "webpack-dev-server --mode development --watch --open --hot",
+    "start": "webpack-dev-server --mode development --watch --hot --host localhost --port 8080",
     "build": "webpack --mode production"
   },
   "keywords": [],
+
   "author": "",
   "license": "ISC",
   "dependencies": {
